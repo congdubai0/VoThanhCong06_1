@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài khoản - Fashion Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS riêng cho form Auth căn giữa đẹp mắt */
+        .auth-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 80vh;
+        }
+        .auth-container {
+            width: 100%;
+            max-width: 400px;
+            padding: 40px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .auth-title { margin-bottom: 24px; font-size: 24px; color: white; font-weight: 700; }
+        .form-group { margin-bottom: 16px; text-align: left; }
+        .form-input {
+            width: 100%; padding: 14px;
+            background: var(--bg-dark); border: 1px solid var(--border);
+            color: white; border-radius: 10px; outline: none; transition: 0.3s;
+        }
+        .form-input:focus { border-color: var(--primary); }
+        .switch-link { margin-top: 24px; font-size: 14px; color: var(--text-secondary); }
+        .switch-link span { color: var(--primary); cursor: pointer; font-weight: bold; }
+        .switch-link span:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">👔</div>
+                    <div class="logo-text"><h1>FASHION ELITE</h1><span>Account</span></div>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Trang chủ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main auth-wrapper">
+        <div class="auth-container" id="login-form">
+    <h2 class="auth-title">Đăng Nhập</h2>
+    
+    <div class="form-group">
+        <label style="color: #ccc; font-size: 14px; margin-bottom: 5px; display: block;">Email</label>
+        <input type="email" id="login-email" class="form-input" placeholder="Nhập email của bạn...">
+    </div>
+
+    <div class="form-group">
+        <label style="color: #ccc; font-size: 14px; margin-bottom: 5px; display: block;">Mật khẩu</label>
+        <input type="password" id="login-pass" class="form-input" placeholder="Nhập mật khẩu...">
+    </div>
+
+    <button type="button" class="btn-primary" style="width: 100%; padding: 14px; margin-top: 10px;" onclick="handleLogin()">
+        ĐĂNG NHẬP
+    </button>
+
+    <div style="margin-top: 15px; text-align: right;">
+        <a href="#" onclick="handleForgotPassword()">Quên mật khẩu?</a>
+    </div>
+
+    <div class="switch-link">
+        Chưa có tài khoản? <span onclick="toggleAuth()">Đăng ký ngay</span>
+    </div>
+</div>
+
+       <div class="auth-container" id="register-form" style="display: none;">
+    <h2 class="auth-title">Tạo Tài Khoản</h2>
+    <div class="form-group">
+        <input type="text" id="reg-name" class="form-input" placeholder="Họ và tên">
+    </div>
+    <div class="form-group">
+        <input type="email" id="reg-email" class="form-input" placeholder="Email">
+    </div>
+    <div class="form-group">
+        <input type="password" id="reg-pass" class="form-input" placeholder="Mật khẩu">
+    </div>
+    
+    <div class="form-group">
+        <input type="password" id="reg-confirm-pass" class="form-input" placeholder="Nhập lại mật khẩu">
+    </div>
+    <button class="btn-primary" style="width: 100%; padding: 14px;" onclick="handleRegister()">ĐĂNG KÝ</button>
+    <div class="switch-link">
+        Đã có tài khoản? <span onclick="toggleAuth()">Đăng nhập</span>
+    </div>
+</div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>

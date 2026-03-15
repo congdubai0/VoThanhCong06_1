@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Elite - Trang Chủ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>/* ================= FUTURE THEME OVERRIDE ================= */
+body {
+  background: #020617;
+  color: #e5e7eb;
+  overflow-x: hidden;
+}
+
+/* ==== NỀN ĐỘNG ==== */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: -50%;
+  z-index: -2;
+}
+
+body::before {
+  background:
+    radial-gradient(circle at 20% 30%, rgba(139,92,246,.25), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(94,231,255,.25), transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(255,78,205,.15), transparent 45%);
+  animation: bgFlow 22s linear infinite;
+}
+
+body::after {
+  background:
+    linear-gradient(rgba(94,231,255,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(94,231,255,.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: gridMove 12s linear infinite;
+}
+
+@keyframes bgFlow {
+  0% { transform: translate(0,0); }
+  50% { transform: translate(6%,6%); }
+  100% { transform: translate(0,0); }
+}
+
+@keyframes gridMove {
+  from { background-position: 0 0; }
+  to { background-position: 60px 60px; }
+}
+
+/* ==== HEADER KÍNH ==== */
+.header {
+  background: rgba(255,255,255,.05);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+/* ==== HERO ==== */
+.hero-title-large {
+  text-shadow:
+    0 0 20px rgba(94,231,255,.6),
+    0 0 40px rgba(139,92,246,.4);
+}
+
+.hero-bg {
+  filter: blur(40px) saturate(120%);
+}
+
+/* ==== BUTTON ==== */
+.btn-glow,
+.btn-primary {
+  border: 1px solid rgba(255,78,205,.6);
+  background: linear-gradient(
+    135deg,
+    rgba(255,78,205,.25),
+    rgba(94,231,255,.25)
+  );
+  box-shadow: 0 0 30px rgba(255,78,205,.5);
+  transition: .3s;
+}
+
+.btn-glow:hover,
+.btn-primary:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow:
+    0 0 50px rgba(255,78,205,.8),
+    0 0 90px rgba(94,231,255,.6);
+}
+
+/* ==== PRODUCT CARD ==== */
+.product-grid > * {
+  background: rgba(255,255,255,.05);
+  backdrop-filter: blur(12px);
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,.12);
+  transition: .4s;
+}
+
+.product-grid > *:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 60px rgba(94,231,255,.45);
+}
+
+/* ==== PROMO ==== */
+.promo-section {
+  background: linear-gradient(
+    135deg,
+    rgba(139,92,246,.25),
+    rgba(94,231,255,.25)
+  );
+  border: 1px solid rgba(255,255,255,.15);
+  box-shadow: 0 0 80px rgba(94,231,255,.35);
+}
+
+/* ==== FOOTER ==== */
+.footer {
+  background: rgba(255,255,255,.04);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+</style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">👔</div>
+                    <div class="logo-text">
+                        <h1>GUNDAM STORE</h1>
+                        <span>CR7 Store</span>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Trang chủ</a>
+                    <a href="#block-new-products" class="nav-link">Hàng Mới</a>
+                    <a href="#product-list-men" class="nav-link">Câu Lạc Bộ</a>
+                    <a href="#product-list-women" class="nav-link">Tuyển Quốc Gia</a>
+                    <a href="products.html" class="nav-link">Shop</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="icon-btn">🔍</button>
+                    <button class="icon-btn">
+                        🛒 <span class="badge">0</span>
+                    </button>
+                    <button class="icon-btn" onclick="checkUserStatus()">👤</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-container container">
+            <div class="hero-content-left">
+                <div class="hero-tag">✨ ENGLAND / PORTUGAL 2026</div>
+                <h1 class="hero-title-large">
+                    GUNDAM <br> <span class="gradient-text">IS GOAT.</span>
+                </h1>
+                <p class="hero-desc-new">Manchester United là Câu lạc Bộ Vĩ Đại Nhất Nước Anh.</p>
+                <div class="hero-actions-new">
+                    <button class="btn-glow">Mua Ngay 🔥</button>
+                </div>
+            </div>
+            <div class="hero-image-right">
+                <img src="https://preview.redd.it/double-banner-art-for-this-week-v0-c22kn3080ala1.jpg?width=1199&format=pjpg&auto=webp&s=51876f2cd50f904fbd8eadfd88d4db902e154d6a">
+            </div>
+        </div>
+    </section>
+
+    <main class="main">
+        <div class="container">
+            
+            <section style="margin-bottom: 80px;">
+                <div class="section-header">
+                    <div class="section-badge">New Arrivals</div>
+                    <h2 class="section-title">Sản Phẩm <span class="gradient-text">Mới Nhất</span></h2>
+                    <p class="section-description">Cập nhật xu hướng thời trang mới nhất hôm nay</p>
+                </div>
+                <div id="block-new-products" class="product-grid">
+                    <p style="text-align: center; width: 100%;">Đang tải dữ liệu...</p>
+                </div>
+            </section>
+
+            <section style="margin-bottom: 80px;">
+                <div class="section-header">
+                    <div class="section-badge">Best Sellers</div>
+                    <h2 class="section-title">Đang <span class="gradient-text" style="color: var(--danger);">Giảm Giá Hot</span></h2>
+                </div>
+                <div id="block-hot-products" class="product-grid"></div>
+            </section>
+
+            <section class="promo-section">
+                <div class="promo-text-content">
+                    <span class="promo-badge">🔥 Limited Edition</span>
+                    <h2 class="promo-title">GUNDAM IS GOAT <span class="gradient-text">LEGENDS PORTUGAL</span></h2>
+                    <p class="promo-desc">Thiết kế đột phá, êm ái. Giảm 30% cho đơn hàng đầu tiên.</p>
+                </div>
+                <div class="promo-image-container">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.pjDmVBRZ4UK4pcUZp_YDFgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" class="promo-image-floating" alt="Shoe">
+                </div>
+            </section>
+
+            <section>
+                <div class="section-header"><h2 class="section-title">GUNDAM</h2><span class="gradient-text">V1</span></h2></div>
+                <div id="product-list-men" class="product-grid"></div>
+            </section>
+
+            <section>
+                <div class="section-header"><h2 class="section-title">GUNDAM <span class="gradient-text">V2</span></h2></div>
+                <div id="product-list-women" class="product-grid"></div>
+            </section>
+
+            <section id="shoes-section">
+                <div class="section-header"><h2 class="section-title">Bộ Sưu Tập <span class="gradient-text">All</span></h2></div>
+                <div id="product-list-shoes" class="product-grid"></div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div style="grid-column: span 1.5;">
+                    <div class="footer-logo">
+                        <div class="logo-icon">👔</div>
+                        <div>
+                            <h3>CONG YILDIZ</h3>
+                            <span style="font-size: 11px; color: var(--text-muted);">CR7 STORE</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">Đăng ký để nhận thông tin về bộ sưu tập mới và các ưu đãi độc quyền.</p>
+                    
+                    <div class="newsletter-box">
+                        <h5 style="color:white; margin-bottom: 8px;">Nhận tin tức thời trang</h5>
+                        <form class="newsletter-form">
+                            <input type="email" class="newsletter-input" placeholder="Email của bạn...">
+                            <button class="btn-primary" style="padding: 10px 20px;">Đăng ký</button>
+                        </form>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🎵</a>
+                        <a href="#" class="social-link">🎥</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Khám phá</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Áo Câu Lạc Bộ</a></li>
+                        <li><a href="#">Áo Tuyển Quốc gia</a></li>
+                        <li><a href="#shoes-section">Áo All</a></li>
+                        <li><a href="#">Phụ kiện</a></li>
+                        <li><a href="#">Blog thời trang</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Chính sách</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Vận chuyển & Giao nhận</a></li>
+                        <li><a href="#">Đổi trả trong 30 ngày</a></li>
+                        <li><a href="#">Bảo mật thông tin</a></li>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Liên hệ</h4>
+                    <ul class="footer-contact">
+                        <li><span>📍</span><span>Toà nhà Bitexco, Q.1, TP. HCM</span></li>
+                        <li><span>📞</span><span>1900 888 999</span></li>
+                        <li><span>📧</span><span>support@fashionelite.com</span></li>
+                        <li><span>⏰</span><span>8:00 - 22:00 (T2 - CN)</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="main.js"></script>
+</body>
+</html>

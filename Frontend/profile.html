@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neo Profile – Fashion Elite</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --neon-blue:#5ee7ff;
+  --neon-purple:#8b5cf6;
+  --neon-pink:#ff4ecd;
+  --dark:#020617;
+}
+
+/* ================= BACKGROUND ANIMATION ================= */
+body{
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:#020617;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* GRADIENT FLOW */
+.bg-flow{
+  position:fixed;
+  inset:-50%;
+  background:
+    radial-gradient(circle at 20% 30%, rgba(139,92,246,.25), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(94,231,255,.25), transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(255,78,205,.15), transparent 45%);
+  animation: moveBg 20s linear infinite;
+  z-index:-2;
+}
+
+@keyframes moveBg{
+  0%{transform:translate(0,0)}
+  50%{transform:translate(5%,5%)}
+  100%{transform:translate(0,0)}
+}
+
+/* GRID SCAN */
+.bg-grid{
+  position:fixed;
+  inset:0;
+  background:
+    linear-gradient(rgba(94,231,255,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(94,231,255,.05) 1px, transparent 1px);
+  background-size:60px 60px;
+  animation: gridMove 10s linear infinite;
+  z-index:-1;
+}
+
+@keyframes gridMove{
+  from{background-position:0 0}
+  to{background-position:60px 60px}
+}
+
+/* ================= CARD ================= */
+.profile-card{
+  max-width:720px;
+  margin:90px auto;
+  padding:70px;
+  border-radius:36px;
+  background:rgba(255,255,255,.05);
+  backdrop-filter:blur(20px);
+  position:relative;
+  text-align:center;
+  border:1px solid rgba(255,255,255,.12);
+  box-shadow:
+    0 0 60px rgba(139,92,246,.35),
+    0 0 120px rgba(94,231,255,.25);
+}
+
+/* HOLOGRAM BORDER */
+.profile-card::before{
+  content:"";
+  position:absolute;
+  inset:-2px;
+  border-radius:inherit;
+  background:linear-gradient(
+    120deg,
+    transparent,
+    var(--neon-blue),
+    var(--neon-pink),
+    transparent
+  );
+  animation:borderRun 6s linear infinite;
+  z-index:-1;
+}
+
+@keyframes borderRun{
+  0%{filter:hue-rotate(0deg)}
+  100%{filter:hue-rotate(360deg)}
+}
+
+/* ================= AVATAR ================= */
+.avatar-circle{
+  width:130px;
+  height:130px;
+  margin:0 auto 25px;
+  border-radius:50%;
+  background:
+    radial-gradient(circle at top, white, var(--neon-blue));
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:48px;
+  color:#020617;
+  box-shadow:
+    0 0 40px var(--neon-blue),
+    0 0 80px rgba(94,231,255,.7);
+  animation:pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.06)}
+}
+
+/* ================= TEXT ================= */
+.profile-name{
+  font-size:34px;
+  font-weight:700;
+  letter-spacing:1.2px;
+}
+
+.profile-email{
+  color:#a5b4fc;
+  margin-bottom:50px;
+}
+
+/* ================= INFO ================= */
+.info-box{
+  text-align:left;
+}
+
+.info-box h3{
+  font-size:13px;
+  letter-spacing:3px;
+  color:var(--neon-blue);
+  margin-bottom:30px;
+}
+
+.info-row{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 0;
+  border-bottom:1px solid rgba(255,255,255,.12);
+  color:#9ca3af;
+}
+
+.info-row span:last-child{
+  color:white;
+  font-weight:600;
+}
+
+/* ================= BUTTON ================= */
+.profile-actions{
+  margin-top:60px;
+}
+
+.logout-btn{
+  width:100%;
+  padding:18px;
+  border-radius:18px;
+  border:1px solid rgba(255,78,205,.6);
+  background:
+    linear-gradient(135deg, rgba(255,78,205,.25), rgba(94,231,255,.25));
+  color:white;
+  font-size:15px;
+  letter-spacing:2px;
+  cursor:pointer;
+  transition:.4s;
+  box-shadow:0 0 35px rgba(255,78,205,.5);
+}
+
+.logout-btn:hover{
+  transform:translateY(-4px) scale(1.03);
+  box-shadow:
+    0 0 60px rgba(255,78,205,.8),
+    0 0 120px rgba(94,231,255,.6);
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-flow"></div>
+<div class="bg-grid"></div>
+
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+      <div class="logo">
+        <div class="logo-icon">🗾</div>
+        <div class="logo-text">
+          <h1>CÔNG YILDIZ</h1>
+          <span>RONALDO GOAT</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Trang chủ</a>
+        <a href="products.html" class="nav-link">Sản phẩm</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+<div class="container">
+
+<div class="profile-card">
+
+  <div class="avatar-circle">👤</div>
+
+  <!-- GIỮ NGUYÊN ID – KHÔNG ĐỤNG JS -->
+  <div class="profile-name" id="profile-name">Đang tải...</div>
+  <div class="profile-email" id="profile-email">...</div>
+
+  <div class="info-box">
+    <h3>NEURAL USER DATA</h3>
+
+    <div class="info-row">
+      <span>Ngày tham gia</span>
+      <span id="profile-date">...</span>
+    </div>
+
+    <div class="info-row">
+      <span>Cấp độ</span>
+      <span style="color:#facc15">Gold Member 👑</span>
+    </div>
+
+    <div class="info-row">
+      <span>Trạng thái</span>
+      <span style="color:#22c55e">ONLINE</span>
+    </div>
+  </div>
+
+  <div class="profile-actions">
+    <button class="logout-btn" onclick="handleLogout()">
+      SIGN OUT
+    </button>
+  </div>
+
+</div>
+
+</div>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>

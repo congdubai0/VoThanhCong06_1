@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sản Phẩm - Fashion Elite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">NINEHPH</div>
+                    <div class="logo-text">
+                        <h1><Canvas>NINEHPH</Canvas></h1>
+                        <span></span>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Trang chủ</a>
+                    <a href="products.html" class="nav-link">Tất cả sản phẩm</a>
+                    <a href="#" class="nav-link">Bộ sưu tập</a>
+                </nav>
+                <div class="header-actions">
+                    <button class="icon-btn">🔍</button>
+                    <button class="icon-btn">
+                        🛒
+                        <span class="badge">1</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main" style="padding-top: 40px;">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Trang chủ</a>
+                <span>/</span>
+                <a href="#" onclick="window.history.back()">Sản phẩm</a>
+                <span>/</span>
+                <span id="breadcrumb-name" style="color: var(--primary);">Tên sản phẩm</span>
+            </div>
+
+            <div class="detail-container">
+                <div class="detail-gallery">
+                    <div class="main-image-wrapper">
+                        <img id="main-img" src="" alt="Product Image">
+                        <span id="sale-badge" class="sale-badge-detail"></span>
+                    </div>
+                    <div class="gallery-thumbs" id="thumbnails">
+                        </div>
+                </div>
+
+                <div class="detail-info">
+                    <h1 id="product-name" class="detail-title">Loading...</h1>
+                    
+                    <div class="detail-meta">
+                        <div class="rating">
+                            <span>⭐⭐⭐⭐⭐</span>
+                            <span style="font-size: 14px; color: #aaa;">(128 đánh giá)</span>
+                        </div>
+                        <div class="divider">|</div>
+                        <span id="stock-text" style="color: var(--success);">Còn hàng</span>
+                    </div>
+
+                    <div class="price-box">
+                        <span id="sale-price" class="current-price">0 ₫</span>
+                        <div class="old-price-group">
+                            <span id="original-price" class="old-price"></span>
+                            <span id="save-amount" class="save-label"></span>
+                        </div>
+                    </div>
+
+                    <p id="product-desc" class="short-desc">
+                        Mô tả đang cập nhật...
+                    </p>
+
+                    <div class="option-group">
+                        <label>Kích thước:</label>
+                        <div class="size-options">
+                            <button class="size-btn">S</button>
+                            <button class="size-btn active">M</button>
+                            <button class="size-btn">L</button>
+                            <button class="size-btn">XL</button>
+                        </div>
+                    </div>
+
+                    <div class="option-group">
+                        <label>Số lượng:</label>
+                        <div class="qty-control">
+                            <button id="decrease-btn">−</button>
+                            <input type="text" id="quantity" value="1" readonly>
+                            <button id="increase-btn">+</button>
+                        </div>
+                    </div>
+
+                    <div class="detail-actions">
+                        <button id="add-cart-btn" class="btn-action btn-add">
+                            🛒 Thêm vào giỏ
+                        </button>
+                        <button id="buy-now-btn" class="btn-action btn-buy-now">
+                            Mua ngay
+                        </button>
+                    </div>
+
+                    <div class="policy-list">
+                        <div class="policy-item">
+                            <span>🚚</span> Miễn phí vận chuyển đơn từ 500k
+                        </div>
+                        <div class="policy-item">
+                            <span>🔄</span> Đổi trả miễn phí trong 30 ngày
+                        </div>
+                        <div class="policy-item">
+                            <span>🛡️</span> Bảo hành chính hãng 100%
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-tabs-section">
+                <div class="tab-header">
+                    <button class="tab-btn active" data-tab="desc">Mô tả sản phẩm</button>
+                    <button class="tab-btn" data-tab="specs">Thông số kỹ thuật</button>
+                    <button class="tab-btn" data-tab="reviews">Đánh giá</button>
+                </div>
+                <div class="tab-content">
+                    <div id="product-info" style="color: #ccc; line-height: 1.8;">
+                        </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div style="grid-column: span 1.5;">
+                    <div class="footer-logo">
+                        <div class="logo-icon">👔</div>
+                        <div>
+                            <h3>FASHION ELITE</h3>
+                            <span style="font-size: 11px; color: var(--text-muted);">Premium Store</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">Đăng ký để nhận thông tin về bộ sưu tập mới.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Liên hệ</h4>
+                    <ul class="footer-contact">
+                        <li><span>📍</span><span>Toà nhà Bitexco, Q.1, TP. HCM</span></li>
+                        <li><span>📞</span><span>1900 888 999</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div style="text-align: center; border-top: 1px solid #333; padding-top: 20px; color: #666;">
+                <p>&copy; 2026 Fashion Elite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

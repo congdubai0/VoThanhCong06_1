@@ -1,0 +1,135 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@gmail.com",
+      "password": "123",
+      "role": "admin",
+      "joinedDate": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Test User",
+      "email": "user@gmail.com",
+      "password": "123",
+      "role": "user",
+      "joinedDate": "2024-01-02T00:00:00.000Z"
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "Thời trang Nam" },
+    { "id": 2, "name": "Thời trang Nữ" },
+    { "id": 3, "name": "Giày dép" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Áo Manchester United 2024",
+      "price": 700000,
+      "sale": 20,
+      "stock": 50,
+      "image": "https://tse4.mm.bing.net/th/id/OIP.0LAd78lHbTvaio7dQ5m6IgHaHa?w=500&h=500&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "name": "Áo Real Madrid 2024",
+      "price": 250000,
+      "sale": 0,
+      "stock": 100,
+      "image": "https://tse1.mm.bing.net/th/id/OIP.-5Hqsbsgi79RI4vURMa9MAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "categoryId": 1
+    },
+    {
+      "id": 3,
+      "name": "Áo Barcelona 2024",
+      "price": 450000,
+      "sale": 5,
+      "stock": 30,
+      "image": "https://tse1.mm.bing.net/th/id/OIP.cqPcOrHF2NHFvpKxmijkIwAAAA?w=400&h=400&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "categoryId": 1
+    },
+    {
+      "id": 4,
+      "name": "Áo Chelsea 2024",
+      "price": 1250000,
+      "sale": 10,
+      "stock": 15,
+      "image": "https://hidosport.vn/wp-content/uploads/2023/10/quan-ao-chelsea-mau-xanh-san-khach-thu-3-2024.jpg",
+      "categoryId": 1
+    },
+    {
+      "id": 5,
+      "name": "Áo Portugal World Cup 2024",
+      "price": 850000,
+      "sale": 15,
+      "stock": 20,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.O3PBBtYBwI9gy9Qkm4R5_wHaHa?w=864&h=864&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "categoryId": 2
+    },
+    {
+      "id": 6,
+      "name": "Áo Scotland World Cup 2024",
+      "price": 320000,
+      "sale": 0,
+      "stock": 40,
+      "image": "https://dothethao.net.vn/wp-content/uploads/2019/11/ao-bong-da-doi-tuyen-scotland-san-nha-euro-2020-1.jpg",
+      "categoryId": 2
+    },
+    {
+      "id": 7,
+      "name": "Áo paris saint germain 2024",
+      "price": 300000,
+      "sale": 50,
+      "stock": 10,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.uDFDeoLIZAAz9zFPEaxaZwHaJQ?w=936&h=1170&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "categoryId": 2
+    },
+    {
+      "id": 8,
+      "name": "Áo bayern munich 2024",
+      "price": 1500000,
+      "sale": 0,
+      "stock": 5,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.Oak-_bC3OwOOyBB5cVRxgQHaJ4?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "categoryId": 2
+    },
+    {
+      "id": 9,
+      "name": "Áo Dortmund 2024",
+      "price": 2500000,
+      "sale": 10,
+      "stock": 12,
+      "image": "https://tse1.mm.bing.net/th/id/OIP.XILXjlVbZny0KmPhNKXUawHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "categoryId": 3
+    },
+    {
+      "id": 10,
+      "name": "Áo Bayer Leverkusen 2024",
+      "price": 2200000,
+      "sale": 20,
+      "stock": 8,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.mplKJkT72uLbMpvrFEZd1gHaHa?w=480&h=480&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "categoryId": 3
+    },
+    {
+      "id": 11,
+      "name": "Áo AC Milan 2024",
+      "price": 950000,
+      "sale": 5,
+      "stock": 25,
+      "image": "https://tse4.mm.bing.net/th/id/OIP.R-xNPj_EBKLUs8wVn6qsawAAAA?w=300&h=450&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "categoryId": 3
+    },
+    {
+      "id": 12,
+      "name": "Áo Juventus 2024",
+      "price": 1200000,
+      "sale": 0,
+      "stock": 100,
+      "image": "https://tse3.mm.bing.net/th/id/OIP.kJURb6DmPKnzllAHX_f7EQHaLH?w=1200&h=1800&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "categoryId": 3
+    }
+  ]
+}
